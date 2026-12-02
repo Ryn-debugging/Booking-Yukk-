@@ -1,9 +1,5 @@
 # 📅 BookingYukk! — Platform Booking Digital untuk UMKM
 
-![Status](https://shields.io)
-![Platform](https://shields.io)
-![Target](https://shields.io)
-
 **BookingYukk!** adalah platform manajemen reservasi dan *booking* berbasis web yang dirancang khusus untuk membantu pelaku Usaha Mikro, Kecil, dan Menengah (UMKM) di Indonesia mendigitalisasi sistem antrean dan pemesanan jadwal mereka. 
 
 Repositori ini berisi kode sumber untuk halaman **Company Profile** resmi BookingYukk! yang berfungsi sebagai gerbang informasi utama bagi calon mitra UMKM maupun pelanggan.
@@ -123,8 +119,8 @@ Karena website ini dibangun menggunakan teknologi web standar (*static web*), An
 
 ## 🛠️ Teknologi yang Digunakan
 
-* **HTML5** — Struktur semantik halaman web.
-* **CSS3 / Tailwind CSS** — Tata letak responsif (*mobile-first design*) dan *styling* modern.
+* **HTML** — Struktur semantik halaman web.
+* **CSS3** — Tata letak responsif (*mobile-first design*) dan *styling* modern.
 * **JavaScript (Vanilla JS)** — Interaktivitas menu, animasi gulir (*scroll*), dan simulasi formulir.
 * **Font Awesome / Lucide Icons** — Ikon antarmuka pengguna.
 
@@ -134,7 +130,8 @@ Karena website ini dibangun menggunakan teknologi web standar (*static web*), An
 
 Proyek *company profile* ini akan terus dikembangkan seiring bertambahnya fitur pada aplikasi inti **BookingYukk!**. Rencana pengembangan ke depan meliputi:
 - [ ] Penambahan kalkulator estimasi penghematan waktu untuk UMKM.
-- [ ] Integrasi *live chat* bantuan pendaftaran mitra.
+- [ ] Integrasi api wa dengan website
+- [ ] pengingat booking
 - [ ] Halaman studi kasus (*success story*) dari mitra UMKM yang telah bergabung.
 
 ---
@@ -142,9 +139,9 @@ Proyek *company profile* ini akan terus dikembangkan seiring bertambahnya fitur 
 ## 📞 Kontak & Informasi
 
 Ingin bermitra atau memiliki pertanyaan seputar **BookingYukk!**?
-* **Website:** [www.bookingyukk.id](https://bookingyukk.id) *(contoh)*
-* **Email:** halo@bookingyukk.id
+* **Website:** [www.bookingyukk.vercel](https://ryn-debugging.github.io/Booking-Yukk-/) 
+* **instagram:** https://www.instagram.com/Booking.yukk/
 * **WhatsApp Support:** +62 812-XXXX-XXXX
 
 ---
-*Dibuat dengan ❤️ untuk mendukung digitalisasi UMKM Indonesia.*
+*Dibuat dengan sepenuh hati untuk mendukung digitalisasi UMKM Indonesia maju 2045.*
